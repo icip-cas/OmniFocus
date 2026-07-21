@@ -1,0 +1,32 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local environments
+.venv/
+venv/
+
+# Local secrets and data
+.env
+.env.*
+outputs/
+results/
+logs/
+*.log
+
+# Model/data artifacts
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.wav
+*.flac
+*.mp3
